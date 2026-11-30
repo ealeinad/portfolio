@@ -400,12 +400,12 @@ const ME_EN = {
         { src: "img/noticias-mobile.webp", alt: "Mobile screens: sports, weather, homepage, article footer, menu and radio station", cap: "Mobile: sports, interactive weather, homepage, menu and radio" }
       ],
       facts: { Role: "UX/UI & Visual Designer, front-end", Audience: "Hispanic audiences in 20+ U.S. cities", Year: "2025", Deliverables: "Design system, page templates, logo & brandbook", Sites: "noticiaspalmsprings.com · elboton.com · noticias48kvo.com", Tools: "Figma, WordPress, HTML/CSS, GA4" } },
-    { id: "p6", name: "NBC Palm Springs App", tag: "Design proposal · UX research · UX/UI · 2026", color: "#16245e", locked: true, linkLocked: true,
+    { id: "p6", name: "NBC Palm Springs App", tag: "Design proposal · UX research · UX/UI · Design system · 2026", color: "#16245e", locked: true, linkLocked: true,
       logo: "NBC Palm Springs",
       cover: "img/nbc-phones.webp", coverAlt: "Redesigned NBC Palm Springs app: weather, home and alerts screens",
       summary: "A redesign proposal for the NBC Palm Springs news app, rebuilt around the four questions Coachella Valley residents actually open it for.",
       problem: "The app works like the station's website inside an app wrapper. It's organized around the station's shows and ad inventory instead of what residents need. About 87K people have installed it, but only around 6.6K open it in a given month: it gets downloaded, but it doesn't become a habit.",
-      approach: "I audited the current iOS build, read through App Store reviews and scanned the main local competitor, KESQ. I found nine problem areas, from navigation that follows the station's org chart to stale stories and an alerts ticker nobody can read. From there I defined five design principles, a new five-tab structure and a prioritized list of fixes, then designed and prototyped the new app for iPhone and Android, with a visual system that stays unmistakably NBC.",
+      approach: "I audited the current iOS build, read through App Store reviews and scanned the main local competitor, KESQ. I found nine problem areas, from navigation that follows the station's org chart to stale stories and an alerts ticker nobody can read. From there I defined five design principles, a new five-tab structure and a prioritized list of fixes, then designed and prototyped the new app for iPhone and Android. To hold it all together, I built a design system: tokens for color, type, spacing and radius, the station navy and the six peacock feathers as topic colors, NBC Tinker paired with Inter, and a component library (alert cards, live and story cards, chips, buttons, the tab bar, weather modules and form fields) that works across iOS, Android and the website.",
       chipsLabel: "Four questions, one tap each",
       pages: ["What's happening near me?", "Is my road open?", "What's the weather?", "Can I watch live?"],
       contributionsLabel: "Design principles",
@@ -419,9 +419,12 @@ const ME_EN = {
       images: [
         { src: "img/nbc-screens.webp", alt: "Redesigned app screens: launch, onboarding, home and live", cap: "The full flow: launch, onboarding, home, live and more" },
         { src: "img/nbc-principles.webp", alt: "Five design principles: local first, fresh or flagged, utilities one tap away, sponsored is labeled, users choose", cap: "Five principles that guide every screen" },
-        { src: "img/nbc-visual-system.webp", alt: "Visual system: color palette, type scale and key components", cap: "Visual system: NBC navy, the peacock colors as topic labels, Inter type and key components" }
+        { src: "img/nbc-visual-system.webp", alt: "Visual system: color palette, type scale and key components", cap: "Visual system: NBC navy, the peacock colors as topic labels, Inter type and key components" },
+        { src: "img/nbc-ds-foundations.webp", alt: "Design system foundations: station navy, six peacock feather colors, topic kickers and NBC Tinker typography", cap: "Design system · Foundations: color tokens, topic kickers and type" },
+        { src: "img/nbc-ds-components.webp", alt: "Design system components: alert cards, story list, story card, weather, live card, badges, buttons, chips, tab bar, search, segmented control, toggles and sponsored card", cap: "Design system · Components shared by iOS, Android and the website" },
+        { src: "img/nbc-ds-brand.webp", alt: "Design system brand moments: app and website headers, signature gradients, topic kickers and form fields", cap: "Design system · Headers, gradients and form fields" }
       ],
-      facts: { Role: "UX researcher & UX/UI designer", App: "NBC Palm Springs, iPhone & Android", Publisher: "OTA Broadcasting / Entravision", Research: "Heuristic walkthrough, App Store reviews, competitive scan", Year: "2026" } },
+      facts: { Role: "UX researcher & UX/UI designer", App: "NBC Palm Springs, iPhone & Android", Publisher: "OTA Broadcasting / Entravision", Research: "Heuristic walkthrough, App Store reviews, competitive scan", "Design system": "Tokens, NBC Tinker + Inter, component library", Year: "2026" } },
     { id: "p8", name: "Community App", tag: "UX/UI · Community app · Web & mobile", color: "#5559d8",
       coverPhoto: "img/cm-cover.webp", coverAlt: "Community app feed on a laptop and a phone", coverPos: "50% 45%",
       summary: "A Spanish-language community app where Hispanic neighbors in U.S. cities share local news, alerts, recommendations and events. (The app's real name is confidential.)",
@@ -605,11 +608,11 @@ const ME_ES = {
         { alt: "Pantallas móviles: deportes, clima, inicio, pie de artículo, menú y estación de radio", cap: "Móvil: deportes, clima interactivo, inicio, menú y radio" }
       ],
       facts: { "Rol": "Diseñadora UX/UI y visual, front-end", "Audiencia": "Audiencias hispanas en más de 20 ciudades de EE. UU.", "Año": "2025", "Entregables": "Sistema de diseño, plantillas, logotipo y brandbook", "Sitios": "noticiaspalmsprings.com · elboton.com · noticias48kvo.com", "Herramientas": "Figma, WordPress, HTML/CSS, GA4" } },
-    { name: "App NBC Palm Springs", tag: "Propuesta de diseño · Investigación UX · UX/UI · 2026",
+    { name: "App NBC Palm Springs", tag: "Propuesta de diseño · Investigación UX · UX/UI · Sistema de diseño · 2026",
       coverAlt: "App rediseñada de NBC Palm Springs: pantallas de clima, inicio y alertas",
       summary: "Una propuesta de rediseño para la app de noticias NBC Palm Springs, reconstruida alrededor de las cuatro preguntas por las que los residentes del Valle de Coachella realmente la abren.",
       problem: "La app funciona como el sitio web de la estación dentro de una app. Está organizada alrededor de los programas y el inventario publicitario de la estación, no de lo que necesitan los residentes. Unas 87 mil personas la han instalado, pero solo unas 6,600 la abren en un mes: se descarga, pero no se vuelve un hábito.",
-      approach: "Audité la versión actual para iOS, leí las reseñas de la App Store y analicé al principal competidor local, KESQ. Encontré nueve áreas problemáticas, desde una navegación que sigue el organigrama de la estación hasta noticias viejas y una cinta de alertas que nadie puede leer. Con eso definí cinco principios de diseño, una nueva estructura de cinco pestañas y una lista priorizada de mejoras, y después diseñé y prototipé la nueva app para iPhone y Android, con un sistema visual que sigue siendo inconfundiblemente NBC.",
+      approach: "Audité la versión actual para iOS, leí las reseñas de la App Store y analicé al principal competidor local, KESQ. Encontré nueve áreas problemáticas, desde una navegación que sigue el organigrama de la estación hasta noticias viejas y una cinta de alertas que nadie puede leer. Con eso definí cinco principios de diseño, una nueva estructura de cinco pestañas y una lista priorizada de mejoras, y después diseñé y prototipé la nueva app para iPhone y Android. Para unir todo, construí un sistema de diseño: tokens de color, tipografía, espaciado y radios, el azul marino de la estación y las seis plumas del pavorreal como colores de tema, NBC Tinker con Inter, y una librería de componentes (tarjetas de alerta, tarjetas de en vivo y de nota, chips, botones, la barra de pestañas, módulos de clima y campos de formulario) que funciona en iOS, Android y el sitio web.",
       chipsLabel: "Cuatro preguntas, a un toque cada una",
       pages: ["¿Qué está pasando cerca de mí?", "¿Mi camino está abierto?", "¿Cómo está el clima?", "¿Puedo verlo en vivo?"],
       contributionsLabel: "Principios de diseño",
@@ -623,9 +626,12 @@ const ME_ES = {
       images: [
         { alt: "Pantallas rediseñadas: inicio de la app, onboarding, inicio y en vivo", cap: "El flujo completo: arranque, onboarding, inicio, en vivo y más" },
         { alt: "Cinco principios de diseño", cap: "Cinco principios que guían cada pantalla" },
-        { alt: "Sistema visual: paleta de color, tipografía y componentes clave", cap: "Sistema visual: el azul marino de NBC, los colores del pavorreal como etiquetas de tema, tipografía Inter y componentes clave" }
+        { alt: "Sistema visual: paleta de color, tipografía y componentes clave", cap: "Sistema visual: el azul marino de NBC, los colores del pavorreal como etiquetas de tema, tipografía Inter y componentes clave" },
+        { alt: "Fundamentos del sistema de diseño: azul marino, los seis colores de las plumas, kickers por tema y tipografía NBC Tinker", cap: "Sistema de diseño · Fundamentos: tokens de color, kickers y tipografía" },
+        { alt: "Componentes del sistema de diseño: tarjetas de alerta, notas, clima, en vivo, badges, botones, chips, barra de pestañas, búsqueda, controles y patrocinados", cap: "Sistema de diseño · Componentes compartidos por iOS, Android y el sitio web" },
+        { alt: "Momentos de marca: encabezados de app y sitio, degradados y campos de formulario", cap: "Sistema de diseño · Encabezados, degradados y campos de formulario" }
       ],
-      facts: { "Rol": "Investigadora UX y diseñadora UX/UI", "App": "NBC Palm Springs, iPhone y Android", "Editor": "OTA Broadcasting / Entravision", "Investigación": "Recorrido heurístico, reseñas de la App Store, análisis de competencia", "Año": "2026" } },
+      facts: { "Rol": "Investigadora UX y diseñadora UX/UI", "App": "NBC Palm Springs, iPhone y Android", "Editor": "OTA Broadcasting / Entravision", "Investigación": "Recorrido heurístico, reseñas de la App Store, análisis de competencia", "Sistema de diseño": "Tokens, NBC Tinker + Inter, librería de componentes", "Año": "2026" } },
     { name: "Community App", tag: "UX/UI · App comunitaria · Web y móvil",
       coverAlt: "Feed de la app comunitaria en una laptop y un celular",
       summary: "Una app comunitaria en español donde vecinos hispanos en ciudades de EE. UU. comparten noticias locales, alertas, recomendaciones y eventos. (El nombre real de la app es confidencial.)",
